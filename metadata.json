@@ -1,0 +1,6 @@
+{
+  "name": "SEO Assistant",
+  "description": "An expert SEO assistant that generates catchy Title tags, short Meta Descriptions, three specific H2 subheadings, and five related keywords for any prompt or keyword.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
